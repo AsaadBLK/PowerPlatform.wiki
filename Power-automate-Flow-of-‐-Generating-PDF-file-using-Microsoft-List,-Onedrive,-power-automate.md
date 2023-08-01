@@ -22,7 +22,7 @@ Finally, the generated PDF file will be stored in a specified folder on OneDrive
 
 ![Power automate Flow - MS list](https://github.com/AsaadBLK/PowerPlatform/assets/18003300/4bdc23a9-2a72-4f60-a40c-40bd69a754f8)
 
-![Power automate Flow - Generate pdf file](https://github.com/AsaadBLK/PowerPlatform/assets/18003300/41a16478-3d54-4a84-bc81-1a31a7bca8fa)
+![image](https://github.com/AsaadBLK/PowerPlatform/assets/18003300/5d9b4f96-fabc-4d57-a662-58fbf2597207)
 
 ![File Path](https://github.com/AsaadBLK/PowerPlatform/assets/18003300/e28a6df1-6a69-4a6b-bf85-8f0192af5be9)
 
